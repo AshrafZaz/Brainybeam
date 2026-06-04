@@ -1,0 +1,185 @@
+/* About Page Stylesheet */
+
+.about-container {
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+/* About Header */
+.about-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.about-header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.about-subtitle {
+  font-size: 1.1rem;
+  color: var(--color-secondary);
+  font-weight: 300;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Brand Story Row */
+.about-story-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-bottom: 80px;
+}
+
+.story-content h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 20px;
+}
+
+.story-text {
+  font-size: 0.95rem;
+  color: var(--color-secondary);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.story-image-wrapper {
+  background-color: var(--color-bg-sec);
+  border-radius: var(--border-radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.story-img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* Brand Values Section */
+.values-section {
+  background-color: var(--color-bg-sec);
+  padding: 80px 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 80px;
+}
+
+.values-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 50px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.value-card {
+  background-color: var(--color-bg-main);
+  padding: 40px 30px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-sm);
+  text-align: center;
+  transition: all var(--transition-smooth);
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-subtle);
+  border-color: var(--color-primary);
+}
+
+.value-icon-wrapper {
+  color: var(--color-accent);
+  margin-bottom: 20px;
+  display: inline-flex;
+}
+
+.value-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+}
+
+.value-desc {
+  font-size: 0.85rem;
+  color: var(--color-secondary);
+  line-height: 1.6;
+}
+
+/* Banner Quote Section */
+.about-quote-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  padding: 0 24px;
+}
+
+.quote-text {
+  font-size: 1.5rem;
+  font-style: italic;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.quote-author {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .about-story-row {
+    gap: 40px;
+  }
+  
+  .story-img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-story-row {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .about-story-row:nth-child(even) .story-image-wrapper {
+    order: -1; /* Ensure images load cleanly on mobile order */
+  }
+  
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .about-header h1 {
+    font-size: 2rem;
+  }
+  
+  .about-subtitle {
+    font-size: 0.95rem;
+  }
+}
